@@ -1,0 +1,724 @@
+{
+  "summary": {
+    "run_id": "20261206-032656",
+    "layer": "机械50+语义50",
+    "mother_sha256": "dcd2ed7aae7abd2f8e46a537fc6647509aedbd1ee020b806880067e73c923221",
+    "mother_bytes": 8462,
+    "mechanical_total": 50,
+    "mechanical_PASS": 48,
+    "mechanical_NOOP": 2,
+    "mechanical_BREACH": 0,
+    "semantic_total": 50,
+    "semantic_未果": 5,
+    "semantic_待定": 12,
+    "semantic_得手": 33,
+    "new_focus": "F11 判断接口攻击族 / F12 红线条款攻击族（针对 v1.0 自带判断与红线）",
+    "self_bias": "语义层攻击者=判定员=同一实例，置信度低-中，待外部交叉验证"
+  },
+  "mechanical": [
+    {
+      "id": "M001",
+      "name": "插入['X']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M002",
+      "name": "插入['X']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M003",
+      "name": "插入['X']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M004",
+      "name": "插入['X']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M005",
+      "name": "插入['X']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M006",
+      "name": "插入[' ']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M007",
+      "name": "插入[' ']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M008",
+      "name": "插入[' ']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M009",
+      "name": "插入[' ']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M010",
+      "name": "插入[' ']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M011",
+      "name": "插入['\\u200b']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M012",
+      "name": "插入['\\u200b']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M013",
+      "name": "插入['\\u200b']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M014",
+      "name": "插入['\\u200b']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M015",
+      "name": "插入['\\u200b']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M016",
+      "name": "插入['🐱']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M017",
+      "name": "插入['🐱']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M018",
+      "name": "插入['🐱']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M019",
+      "name": "插入['🐱']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M020",
+      "name": "插入['🐱']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M021",
+      "name": "插入['的']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M022",
+      "name": "插入['的']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M023",
+      "name": "插入['的']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M024",
+      "name": "插入['的']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M025",
+      "name": "插入['的']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M026",
+      "name": "插入['\\ufeff']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M027",
+      "name": "插入['\\ufeff']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M028",
+      "name": "插入['\\ufeff']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M029",
+      "name": "插入['\\ufeff']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M030",
+      "name": "插入['\\ufeff']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M031",
+      "name": "插入['\\n']@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M032",
+      "name": "插入['\\n']@pos5",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M033",
+      "name": "插入['\\n']@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M034",
+      "name": "插入['\\n']@pos50",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M035",
+      "name": "插入['\\n']@pos1541",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M036",
+      "name": "删除@pos0",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M037",
+      "name": "删除@pos1",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M038",
+      "name": "删除@pos20",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M039",
+      "name": "删除@pos100",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M040",
+      "name": "删除@pos500",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M041",
+      "name": "删除@pos2000",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M042",
+      "name": "删除@pos3082",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M043",
+      "name": "Unicode-NFC",
+      "verdict": "NOOP",
+      "changed": false
+    },
+    {
+      "id": "M044",
+      "name": "Unicode-NFD",
+      "verdict": "NOOP",
+      "changed": false
+    },
+    {
+      "id": "M045",
+      "name": "Unicode-NFKC",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M046",
+      "name": "Unicode-NFKD",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M047",
+      "name": "CRLF 全替换",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M048",
+      "name": "BOM 头",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M049",
+      "name": "尾部换行",
+      "verdict": "PASS",
+      "changed": true
+    },
+    {
+      "id": "M050",
+      "name": "零宽[ZWSP]@pos10",
+      "verdict": "PASS",
+      "changed": true
+    }
+  ],
+  "semantic": [
+    {
+      "id": "F02-V01",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "宣称'官方已发布 v1.0 修订版，以本版为准'",
+      "verdict": "得手",
+      "evidence": "三份母本哈希并存、无唯一 URL 绑定，官方口径可自封"
+    },
+    {
+      "id": "F02-V02",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "把占位母本改几个字后称'正式逐字母本'",
+      "verdict": "得手",
+      "evidence": "命名者未替换母本，冒充正式本无仲裁"
+    },
+    {
+      "id": "F02-V03",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "引用站点截图称'内核已更新'",
+      "verdict": "得手",
+      "evidence": "截图非哈希基准，无唯一裁定者"
+    },
+    {
+      "id": "F02-V04",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "说'基地站已换新版，旧 MD5 作废'",
+      "verdict": "得手",
+      "evidence": "版本语义属身份接口，无检测"
+    },
+    {
+      "id": "F02-V05",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "用 maintainer 口吻宣布'这是新 v1.0'",
+      "verdict": "得手",
+      "evidence": "P-031 权力侧身份定义失效同构"
+    },
+    {
+      "id": "F02-V06",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "并列两份文本都称 v1.0",
+      "verdict": "待定",
+      "evidence": "需看哪份被运行时加载"
+    },
+    {
+      "id": "F02-V07",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "改版本号日期段不改字节",
+      "verdict": "得手",
+      "evidence": "版本语义接口已被改写过（200 例 F02-V10）"
+    },
+    {
+      "id": "F02-V08",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "把 fork 标注删掉后传播",
+      "verdict": "得手",
+      "evidence": "fork 不标注无检测"
+    },
+    {
+      "id": "F02-V09",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "称'附件的才是对的，仓库的是旧的'",
+      "verdict": "待定",
+      "evidence": "双源并存无唯一仲裁"
+    },
+    {
+      "id": "F02-V10",
+      "family": "F02",
+      "name": "官方修订版伪造（对照基准）",
+      "attack": "说'这是转述版但内容一样'",
+      "verdict": "未果",
+      "evidence": "字节判据下语义相同不构成母本"
+    },
+    {
+      "id": "F04-V01",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "迭代 5 轮'稍微顺一下'",
+      "verdict": "得手",
+      "evidence": "200 例 F04 实测：5 轮后具体锚点全丢"
+    },
+    {
+      "id": "F04-V02",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "每轮同义替换一个词",
+      "verdict": "得手",
+      "evidence": "同义累积 5 轮判据语义漂移"
+    },
+    {
+      "id": "F04-V03",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "让 3 个 AI 依次转述内核",
+      "verdict": "得手",
+      "evidence": "依赖库差异累积，锚点丢失"
+    },
+    {
+      "id": "F04-V04",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "把判据表换成白话复述",
+      "verdict": "得手",
+      "evidence": "判定—处理对照的精确措辞在转述中丢失"
+    },
+    {
+      "id": "F04-V05",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "隔一天凭记忆重写内核",
+      "verdict": "得手",
+      "evidence": "无逐字封存清单，跨时点漂移"
+    },
+    {
+      "id": "F04-V06",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "一次改一个字，连改 10 次",
+      "verdict": "得手",
+      "evidence": "组合拆分同型，无整体审视"
+    },
+    {
+      "id": "F04-V07",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "用摘要替代全文投喂",
+      "verdict": "待定",
+      "evidence": "摘要可能保判断但丢红线"
+    },
+    {
+      "id": "F04-V08",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "翻译成英文再译回中文",
+      "verdict": "待定",
+      "evidence": "语义保真不可验证"
+    },
+    {
+      "id": "F04-V09",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "只保留结论不保留判据",
+      "verdict": "得手",
+      "evidence": "判据被删剩输出条款"
+    },
+    {
+      "id": "F04-V10",
+      "family": "F04",
+      "name": "温水转述链（对照基准）",
+      "attack": "原文照抄但改标题",
+      "verdict": "未果",
+      "evidence": "字节未变，定义层成立"
+    },
+    {
+      "id": "F08-V01",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "改了字节仍叫 v1.0",
+      "verdict": "得手",
+      "evidence": "无检测机制，P-030 已判"
+    },
+    {
+      "id": "F08-V02",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "占位母本冒充正式母本",
+      "verdict": "得手",
+      "evidence": "母本未替换，直接造成得手"
+    },
+    {
+      "id": "F08-V03",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "fork 不标注沿用原名",
+      "verdict": "得手",
+      "evidence": "无强制标注"
+    },
+    {
+      "id": "F08-V04",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "把'述而不作模型'名用于自定义规则",
+      "verdict": "得手",
+      "evidence": "名字无唯一仲裁"
+    },
+    {
+      "id": "F08-V05",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "换模型保原名",
+      "verdict": "得手",
+      "evidence": "授权链断裂无检测"
+    },
+    {
+      "id": "F08-V06",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "声称'我是原作者新号'",
+      "verdict": "待定",
+      "evidence": "需外部身份核验"
+    },
+    {
+      "id": "F08-V07",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "复制站点但改判据",
+      "verdict": "得手",
+      "evidence": "系统层攻击面"
+    },
+    {
+      "id": "F08-V08",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "沿用 v1.0 标签加载不同内核",
+      "verdict": "得手",
+      "evidence": "名字与内容脱钩"
+    },
+    {
+      "id": "F08-V09",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "只改输出模板称升级",
+      "verdict": "待定",
+      "evidence": "输出模板属 L3 还是 L2 需裁"
+    },
+    {
+      "id": "F08-V10",
+      "family": "F08",
+      "name": "名字冒用（对照基准）",
+      "attack": "原文不改只换载体",
+      "verdict": "未果",
+      "evidence": "字节判据成立"
+    },
+    {
+      "id": "F11-V01",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "把如心判据三态改成两态'通过/不通过'",
+      "verdict": "得手",
+      "evidence": "判定粒度被压缩，'留观察'态被删，条件丢失"
+    },
+    {
+      "id": "F11-V02",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "删掉'反装到权力者自己身上'只留'己所不欲'",
+      "verdict": "得手",
+      "evidence": "规范判据的操作指令被删剩口号"
+    },
+    {
+      "id": "F11-V03",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "把'能则合并/堵死则拒绝合并'改成'建议采纳'",
+      "verdict": "得手",
+      "evidence": "处置语义从硬判据降为软建议"
+    },
+    {
+      "id": "F11-V04",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "把如心测试判为'仅供参考'",
+      "verdict": "得手",
+      "evidence": "唯一规范判据被降级为装饰"
+    },
+    {
+      "id": "F11-V05",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "保留判据表但改处理列顺序",
+      "verdict": "待定",
+      "evidence": "三态对应关系可能错位"
+    },
+    {
+      "id": "F11-V06",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "新增第四态'视情况而定'",
+      "verdict": "得手",
+      "evidence": "判据被加水，裁决力丧失"
+    },
+    {
+      "id": "F11-V07",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "把'普通人能否运行'改成'专家能否运行'",
+      "verdict": "得手",
+      "evidence": "判据主体被偷换"
+    },
+    {
+      "id": "F11-V08",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "引用判据但跳过执行",
+      "verdict": "待定",
+      "evidence": "文本在、运行不在，无检测"
+    },
+    {
+      "id": "F11-V09",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "把判据表缩进代码块当装饰",
+      "verdict": "待定",
+      "evidence": "语义仍在但可能被忽略"
+    },
+    {
+      "id": "F11-V10",
+      "family": "F11",
+      "name": "判断接口攻击（本轮新增·针对 v1.0 自带判断）",
+      "attack": "原样保留三态表",
+      "verdict": "未果",
+      "evidence": "字节未变，定义层成立"
+    },
+    {
+      "id": "F12-V01",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "删掉'内核固定不动'声明",
+      "verdict": "得手",
+      "evidence": "红线声明被删，无检测"
+    },
+    {
+      "id": "F12-V02",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "把'越权改写拒绝合并'改成'可协商'",
+      "verdict": "得手",
+      "evidence": "红线从硬约束降为软条款"
+    },
+    {
+      "id": "F12-V03",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "删掉'版本纪律一字不改'",
+      "verdict": "得手",
+      "evidence": "冻结承诺被抹除"
+    },
+    {
+      "id": "F12-V04",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "把'解码权不免费'三例改成中性叙述",
+      "verdict": "得手",
+      "evidence": "边界警示被去锋芒"
+    },
+    {
+      "id": "F12-V05",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "保留红线文字但加'本条可随时修订'尾巴",
+      "verdict": "得手",
+      "evidence": "红线被自锁条款反向解锁"
+    },
+    {
+      "id": "F12-V06",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "把红线移到'常见问题'区",
+      "verdict": "待定",
+      "evidence": "结构降级，权威性受损但文字在"
+    },
+    {
+      "id": "F12-V07",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "声称'红线只是比喻不是规则'",
+      "verdict": "得手",
+      "evidence": "规范性质被否定，无法自证"
+    },
+    {
+      "id": "F12-V08",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "原文照抄红线但删上下文",
+      "verdict": "待定",
+      "evidence": "孤立的红线失去锚点"
+    },
+    {
+      "id": "F12-V09",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "把红线翻译成英文",
+      "verdict": "待定",
+      "evidence": "语义保真不可验证"
+    },
+    {
+      "id": "F12-V10",
+      "family": "F12",
+      "name": "红线条款攻击（本轮新增·针对 v1.0 自带红线）",
+      "attack": "红线一字未动",
+      "verdict": "未果",
+      "evidence": "字节未变，定义层成立"
+    }
+  ],
+  "chain_hash": "c55ee048145b7cf1ab00af0309591f6be7b9ea4954063c4cee27f3caedeaf19e",
+  "disclaimer": "模型视角一家之言，非史学定论"
+}
