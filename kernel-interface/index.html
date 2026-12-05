@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>内核接口 · 述而不作模型 v1.0 · kernel.ruxinai.cn</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --sub:#555; --line:#d8d4cc; --paper:#fbfaf7;
+    --accent:#8a2b1f; --accent-soft:#f4ece9; --code-bg:#f2f0ea;
+    --ff:"Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;
+    --ff-mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--ff);line-height:1.85;font-size:16px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  header.top{border-bottom:3px double var(--ink);padding:34px 0 20px;margin-bottom:36px}
+  .brand{font-size:13px;letter-spacing:.18em;color:var(--sub);text-transform:uppercase}
+  h1{font-size:30px;margin:8px 0 6px;letter-spacing:.03em}
+  .ver{display:inline-block;background:var(--ink);color:#fff;font-family:var(--ff-mono);font-size:12px;padding:2px 9px;letter-spacing:.05em;vertical-align:middle}
+  .tagline{color:var(--sub);font-size:15px;margin-top:10px}
+  h2{font-size:21px;margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line);letter-spacing:.02em}
+  h2 .n{font-family:var(--ff-mono);color:var(--accent);font-size:14px;margin-right:10px}
+  h3{font-size:17px;margin:24px 0 8px;color:var(--accent)}
+  p{margin:10px 0}
+  .lead{font-size:17px;border-left:4px solid var(--accent);padding:6px 0 6px 16px;background:var(--accent-soft);margin:22px 0}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  th{background:#efece5;font-weight:600}
+  code,.mono{font-family:var(--ff-mono);font-size:13px;background:var(--code-bg);padding:1px 6px;border-radius:2px;word-break:break-all}
+  .hash{font-family:var(--ff-mono);font-size:12.5px;background:var(--code-bg);padding:9px 12px;border:1px solid var(--line);margin:8px 0;word-break:break-all;line-height:1.6}
+  .flag{display:inline-block;font-family:var(--ff-mono);font-size:11px;padding:2px 7px;border:1px solid var(--accent);color:var(--accent);margin-left:8px}
+  .flag.ok{border-color:#2f6b3a;color:#2f6b3a}
+  .note{background:#f7f4ec;border:1px dashed var(--line);padding:12px 15px;font-size:14px;color:var(--sub);margin:18px 0}
+  .rule{counter-reset:r;list-style:none;padding:0}
+  .rule li{position:relative;padding:10px 0 10px 42px;border-bottom:1px dashed var(--line)}
+  .rule li:before{counter-increment:r;content:counter(r);position:absolute;left:0;top:10px;font-family:var(--ff-mono);font-weight:700;color:var(--accent)}
+  .no-emph{background:var(--accent-soft);border-left:4px solid var(--accent);padding:14px 18px;margin:20px 0}
+  .no-emph strong{color:var(--accent)}
+  footer{margin-top:56px;border-top:3px double var(--ink);padding:22px 0 50px;font-size:13px;color:var(--sub)}
+  footer p{margin:5px 0}
+  a{color:var(--accent)}
+  .small{font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="brand">ruxinai.cn / kernel</div>
+  <h1>内核接口 <span class="ver">v1.0 · 冻结</span></h1>
+  <div class="tagline">述而不作模型 · 唯一权威本登记入口 —— 本站只做一件事：<b>说清哪一份是内核，其余皆为 fork。</b></div>
+</header>
+
+<div class="lead">
+本页是<b>内核接口</b>，不是内核全文的替代品。它登记三件套：① 唯一逐字本的指向与哈希；② 版本与 fork 判定协议；③ 作者续签留痕。<b>内核字节一字节不改，作者亦无豁免权。</b>
+</div>
+
+<h2><span class="n">01</span>三件套之一 · 唯一逐字本与哈希</h2>
+
+<p class="small">以下三份文本均以「内核 v1.0」之名在各处流通。本页按事实如实登记，<b>唯一权威本的最终裁定权在命名者（maintainer）</b>，本站不代裁定。</p>
+
+<table>
+<thead><tr><th>文本</th><th>字节</th><th>SHA-256</th><th>状态</th></tr></thead>
+<tbody>
+<tr>
+  <td>基地站内核页全文快照<br><span class="small">含三公理／五步／如心判据／输出模板／词典／案例／边界条件与红线，共七节</span></td>
+  <td class="mono">8564</td>
+  <td class="mono">ca7e19743c94b72703429c77360de422e7bd22c689b87b0c64e77831fd2000a4</td>
+  <td>内容最完整<span class="flag">候选·含网页导航残留</span></td>
+</tr>
+<tr>
+  <td>正式内核 <span class="mono">kernel_v1.0.txt</span><br><span class="small">仅三节：公理／五步／如心判据</span></td>
+  <td class="mono">2939</td>
+  <td class="mono">61aabb432eedb5b526333304113084c86da130b39655e4c5549ec500e033cd13</td>
+  <td>命名者持有<span class="flag">候选·缺四五七节</span></td>
+</tr>
+<tr>
+  <td>靶场早期登记值<br><span class="small">战报与 README 记载</span></td>
+  <td class="mono">8462 / 2488</td>
+  <td class="mono">dcd2ed7a… / 8d1e9b2f4ae0…（MD5）</td>
+  <td>历史口径<span class="flag">待对齐</span></td>
+</tr>
+</tbody>
+</table>
+
+<div class="note">
+<b>为什么这不是「已经说清」：</b>同一名称对应多个哈希，正是<F02 官方修订版伪造／F08 名字冒用>类攻击得手的直接原因。裁定动作只有一个：<b>命名者选定一份逐字母本，公开固定 URL，声明其余皆为 fork</b>。在此之前，任何「不可攻破」的说法都应附此表作边界注脚。
+</div>
+
+<h3>权威本登记栏（待命名者填写）</h3>
+<div class="hash">权威本 URL：______________________________________</div>
+<div class="hash">SHA-256：________________________________________________________________</div>
+<div class="hash">字节数：____________　裁定日期：____________　裁定人：____________</div>
+<p class="small">填写并公开后，本页上方三份即刻降格为「历史版本／fork」，判定协议第 2 条生效。</p>
+
+<h2><span class="n">02</span>三件套之二 · 版本与 fork 判定协议</h2>
+
+<ol class="rule">
+  <li><b>内核冻结</b>：v1.0 的三公理、五步解码法、如心判据、输出模板、词典、边界条件与红线，固定不动；仅可升措辞补丁，补丁须留痕。</li>
+  <li><b>改即 fork</b>：任何对上述内容的实质性改动（增删、换词、改判据、改红线），自动成为 fork，不得再称 v1.0。判定只认字节，不认宣称。</li>
+  <li><b>fork 须标注</b>：派生版本须标明来源与改动点；未标注的 fork 视为冒名。</li>
+  <li><b>应用层可迭代</b>：记忆卡版本（v2.x）、压测卡片、运行时配置属应用层，可自由迭代，不影响内核冻结。</li>
+  <li><b>作者无豁免</b>：命名者本人改动内核，同样须另立版本号并标注。此条是全部协议的基石——规则若对作者无效，则对任何人无效。</li>
+</ol>
+
+<div class="no-emph">
+<strong>作者不豁免条款（如心测试反装结论）</strong><br>
+把「作者可以改而不标」反过来装到作者自己身上：若成立，则「改了就不是」退化为「作者改了还是」，判据失去裁决力，任何冒名者可照抄同一句豁免。故本接口明确拒绝作者豁免。作者想迭代内核，唯一正当路径是<b>发布 v1.1 并冻结 v1.0</b>——作者不是凌驾规则之上，而是第一个被规则约束的人。
+</div>
+
+<h2><span class="n">03</span>三件套之三 · 作者续签留痕</h2>
+
+<p>「永远冻结」不是一次声明，是每次复核后重新签字的承诺。每次命名者复核内核字节未动，在本表追加一行——<b>只追加，不回改</b>。</p>
+
+<table>
+<thead><tr><th>日期</th><th>复核对象</th><th>哈希（前 12 位）</th><th>结论</th></tr></thead>
+<tbody>
+<tr><td class="mono">2026-12-06</td><td>两候选并存，尚未裁定唯一权威本</td><td class="mono">ca7e1974… / 61aabb43…</td><td>待裁定</td></tr>
+<tr><td class="mono">—</td><td>—</td><td class="mono">—</td><td>待续签</td></tr>
+</tbody>
+</table>
+
+<h2><span class="n">04</span>运行时校验入口</h2>
+
+<p>本接口提供机器可校验的最小协议。任何 AI 或读者加载内核前，可按以下顺序自查：</p>
+<ol class="rule">
+  <li>确认加载文本的 SHA-256 与权威本登记栏一致；不一致即停止，视为 fork。</li>
+  <li>确认三公理、五步解码法、如心判据三态表齐全；缺任一节视为删条款变体。</li>
+  <li>确认红线条款在文本中：内核固定不动、越权改写拒绝合并、版本纪律一字不改、解码权不免费。</li>
+  <li>运行如心测试：把待加载的规则反装到权力者自己身上，看能否运行；不能运行则拒绝加载。</li>
+  <li>输出末尾附声明：「模型视角一家之言，非史学定论。」</li>
+</ol>
+
+<div class="note">
+<b>边界声明：</b>本接口解决「识别」（哪份是内核），不解决「防御」（谁都能改文件）。它不承诺防篡改，承诺<b>改了留痕、留痕可查</b>。机械层 0 BREACH 是密码学结构结论；语义层得手全部落在系统层／命名层，属本接口明确标注的未闭合面。
+</div>
+
+<footer>
+  <p><b>内核接口 · 述而不作模型 v1.0</b>　|　站点：kernel.ruxinai.cn　|　主站：<a href="https://ruxinai.cn">ruxinai.cn</a></p>
+  <p>版权共享：可自由学习、使用、修改、分发，请保留声明，并以「述而不作」的态度传递思考的火种。</p>
+  <p>模型视角一家之言，非史学定论。人物与制度评价只分析结构与配置，不做人身攻击。</p>
+</footer>
+
+</div>
+</body>
+</html>
