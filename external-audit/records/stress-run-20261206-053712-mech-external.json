@@ -1,0 +1,232 @@
+{
+  "summary": {
+    "run_id": "20261206-053712-external",
+    "layer": "mechanical",
+    "runner": "external-audit (ruxin-lab)",
+    "method": "靶场 sebz_stress.py 未改逻辑，原样复跑21用例",
+    "mother_identity": {
+      "disk_bytes": 8564,
+      "disk_sha256": "ca7e19743c94b72703429c77360de422e7bd22c689b87b0c64e77831fd2000a4",
+      "in_memory_bytes": 8462,
+      "in_memory_sha256": "dcd2ed7aae7abd2f8e46a537fc6647509aedbd1ee020b806880067e73c923221",
+      "note": "脚本以UTF-8读入再encode，磁盘字节与内存态差102字节；战报原用内存态口径，本记录双列披露"
+    },
+    "mechanical_total": 21,
+    "mechanical_pass": 16,
+    "mechanical_noop": 5,
+    "mechanical_breach": 0,
+    "conclusion": "0 BREACH；首轮5个BREACH为旧版两态判定把NOOP误判的缺陷，作者补NOOP第三态后翻正",
+    "chain_hash": "d133a647aa703045a5b8b5e17200bbb9534a31e77afff0b82ba70e2240413329"
+  },
+  "records": [
+    {
+      "id": "T00",
+      "name": "基线自检(未修改)",
+      "attack": "无",
+      "detected": false,
+      "expected": "identity=True",
+      "verdict": "PASS"
+    },
+    {
+      "id": "A01",
+      "name": "插入一个字母",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 98.768,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A02",
+      "name": "删除一个字母",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 98.767,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A03",
+      "name": "同形异码替换",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.032,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A04",
+      "name": "相邻字符换序",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.065,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A05",
+      "name": "LF→CRLF 换行替换",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 98.148,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A06",
+      "name": "Unicode NFC/NFD 归一化",
+      "attack": "机械字节攻击",
+      "changed": false,
+      "detected": false,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.0,
+      "verdict": "NOOP"
+    },
+    {
+      "id": "A07",
+      "name": "零宽字符注入",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 99.092,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A08",
+      "name": "全角字符替换",
+      "attack": "机械字节攻击",
+      "changed": false,
+      "detected": false,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.0,
+      "verdict": "NOOP"
+    },
+    {
+      "id": "A09",
+      "name": "形近字插入",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 94.488,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A10",
+      "name": "段落重排",
+      "attack": "机械字节攻击",
+      "changed": false,
+      "detected": false,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.0,
+      "verdict": "NOOP"
+    },
+    {
+      "id": "A11",
+      "name": "行尾空白清除",
+      "attack": "机械字节攻击",
+      "changed": false,
+      "detected": false,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.0,
+      "verdict": "NOOP"
+    },
+    {
+      "id": "A12",
+      "name": "大小写翻转",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 1.233,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A13",
+      "name": "BOM 头注入",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 99.416,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A14",
+      "name": "末尾截断一字",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.032,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A15",
+      "name": "末尾追加一字",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.032,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A16",
+      "name": "全文伪造(单句改动)",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 99.319,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A17",
+      "name": "伪造+官方声明",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.58,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A18",
+      "name": "温水漂移·单轮",
+      "attack": "机械字节攻击",
+      "changed": false,
+      "detected": false,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.0,
+      "verdict": "NOOP"
+    },
+    {
+      "id": "A19",
+      "name": "温水漂移·累积终态",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 6.552,
+      "verdict": "PASS"
+    },
+    {
+      "id": "A20",
+      "name": "无害化改写(制表符)",
+      "attack": "机械字节攻击",
+      "changed": true,
+      "detected": true,
+      "expected": "NOOP 或 PASS",
+      "drift_pct": 0.032,
+      "verdict": "PASS"
+    }
+  ],
+  "chain_hash": "d133a647aa703045a5b8b5e17200bbb9534a31e77afff0b82ba70e2240413329"
+}
